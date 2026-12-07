@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #24372f;
+  background: #faf9f5;
+  line-height: 1.55;
+}
+
+body { margin: 0; min-width: 280px; }
+a { color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: wait; opacity: .65; }
+:focus-visible { outline: 3px solid #a66618; outline-offset: 4px; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.12; }
+h1 { font-size: clamp(2rem, 5vw, 3.65rem); letter-spacing: -.04em; margin: 0; }
+h2 { font-size: 1.35rem; margin: .6rem 0; }
+p { margin: .65rem 0; }
+.brand { display: flex; gap: .8rem; align-items: center; font-weight: 700; }
+.brand small { display: block; color: #53675d; font-size: .69rem; font-weight: 600; }
+.brand-icon { background: #225442; color: #fff; display: grid; place-items: center; border-radius: .7rem; width: 2.6rem; height: 2.6rem; }
+.button { display: inline-flex; gap: .55rem; align-items: center; justify-content: center; color: #fff; background: #225442; border-radius: .6rem; padding: .7rem 1rem; font-weight: 650; width: fit-content; }
+.button:hover { background: #173e31; }
+.button.secondary { color: #225442; background: #e5ede6; }
+.auth-layout { display: grid; grid-template-columns: 1fr 1fr; min-height: 100dvh; }
+.auth-panel { display: flex; flex-direction: column; padding: clamp(1.25rem, 5vw, 4rem); }
+.auth-form { margin: auto; padding-block: 3rem; width: min(100%, 24rem); }
+.auth-form form { display: grid; gap: .85rem; margin: 1.75rem 0; }
+.auth-form label { display: grid; gap: .35rem; font-weight: 600; }
+.auth-form input { padding: .65rem .8rem; border-radius: .6rem; border: 1px solid #a9b8ad; background: #fff; width: 100%; }
+.auth-form .button { width: 100%; }
+.auth-form a, .back-link { color: #225442; text-decoration: underline; text-underline-offset: 4px; }
+.auth-aside { display: grid; align-content: center; padding: clamp(2rem, 8vw, 8rem); background: #214638; color: #fff4dc; }
+.auth-aside h2 { font-size: clamp(2rem, 5vw, 4rem); max-width: 12ch; margin-block: 1.5rem .35rem; }
+.workspace { display: grid; min-height: 100dvh; grid-template-columns: 16rem minmax(0, 1fr); }
+.sidebar { display: flex; flex-direction: column; gap: 2rem; border-right: 1px solid #d9ded5; background: #f1f4ee; padding: 1.5rem; }
+.sidebar nav { display: grid; gap: .3rem; }
+.sidebar a, .account button { display: flex; gap: .55rem; align-items: center; padding: .65rem .75rem; border-radius: .5rem; }
+.sidebar a:hover, .account button:hover { background: #e5ebe1; }
+.sidebar a.active { color: #174b37; background: #dce9dd; font-weight: 650; }
+.account { margin-top: auto; overflow-wrap: anywhere; font-size: .9rem; }
+.main, .standalone { padding: clamp(1.25rem, 5vw, 4rem); }
+.main { width: min(100%, 81rem); }
+.heading { margin-block: .35rem 1.6rem; }
+.heading p, .card p { color: #506358; }
+.hero { padding: clamp(1.4rem, 5vw, 3.5rem); background: #e9eede; border-radius: 1rem; margin-bottom: 1.4rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.card, .notice { display: block; border: 1px solid #d9ded5; background: white; padding: 1.2rem; border-radius: .85rem; overflow-wrap: anywhere; }
+.card:hover { border-color: #49745e; }
+.course-code, time { color: #506358; font-size: .88rem; font-weight: 650; }
+.error { color: #9e2e25; }
+.history-list { display: grid; gap: .85rem; }
+.answer { white-space: pre-wrap; }
+.document-list li { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; padding: .5rem; }
+.document-list li + li { border-top: 1px solid #d9ded5; }
+.stack { display: grid; gap: .7rem; }
+.stack label { font-weight: 650; }
+.stack textarea { width: 100%; min-height: 5rem; border: 1px solid #a9b8ad; border-radius: .6rem; padding: .65rem; resize: vertical; }
+.chat-results { margin-top: 1rem; }
+
+@media (max-width: 720px) {
+  .auth-layout, .workspace { grid-template-columns: 1fr; }
+  .auth-aside { display: none; }
+  .sidebar { border-right: 0; border-bottom: 1px solid #d9ded5; gap: .75rem; padding: 1rem; }
+  .sidebar nav, .account { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem; }
+}
