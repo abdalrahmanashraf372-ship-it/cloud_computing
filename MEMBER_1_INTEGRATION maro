@@ -1,0 +1,43 @@
+# Member 1 — Application integration
+
+**Name**   
+**GitHub username**   
+**Date worked**   
+
+## Your assignment
+
++1. Run the application from the [local setup instructions](../README.md). Register a test account, seed the course, and use a permitted searchable PDF to walk through upload, question, citation, and history.
+2. Run the frontend build and backend tests. Record the commands, date, outcomes, and one issue you fixed or one integration decision you verified.
+3. Add a short demo walkthrough with the question you used, the expected PDF and page, and the result you observed. Use sample material approved for sharing.
+
+## Record your work
+
+| Check or change | What I did | Actual result | Evidence link or file | Status |
+| --- | --- | --- | --- | --- |
+| | | | | Pending |
+| | | | | Pending |
+| | | | | Pending |
+
+**What I can explain during the demo**   
+**Remaining issues or checks**   
+
+Record tests you ran, findings you confirmed, and changes you made. Keep passwords, tokens, service-account keys, private student data, and restricted course files out of the repository.
+
+## Commit from your own GitHub account
+
+After the team leader has pushed the shared starting repository, clone it and open it in PowerShell. Run `git var GIT_AUTHOR_IDENT` to verify your name and that the email is associated with your GitHub account. Create your branch before editing this file.
+
+```powershell
+git switch -c member-1-integration
+```
+
+Complete this file with your results. Review the diff and commit it from your branch.
+
+```powershell
+git add -- team-handoff/MEMBER_1_INTEGRATION.md
+git diff --cached
+git commit -m "Document the verified application integration"
+git push -u origin member-1-integration
+```
+
+Open a pull request into `main` and send the team leader the link. To preserve the original commits on `main`, use **Create a merge commit** when merging if the repository allows it.
